@@ -4,6 +4,10 @@
 
 AlloyScape builder sandbox archive · seat=artifex
 
+## Scope and data boundary
+
+Whether this repository is non-clinical is UNKNOWN. The excerpt does not state whether patient data or PHI are accepted, or whether its contents are synthetic-only.
+
 ## What this is
 
 A builder-sandbox archive from the AlloyScape program. It is preserved as-is for provenance; it is not a maintained product and makes no claims beyond the files listed below.
@@ -25,6 +29,13 @@ Part of the [SZL Holdings](https://github.com/szl-holdings) estate (GitHub) · m
 ## Security
 
 See [SECURITY.md](SECURITY.md) — report vulnerabilities via GitHub private vulnerability reporting.
+
+## What this is NOT
+
+- It is not a maintained product.
+- It makes no claims beyond the listed `INBOX`, `craft`, and `projects` files.
+- It has no build or runtime to install; the static files are opened directly.
+- It has no license file; the repository is private and all rights are reserved by SZL Holdings until a license is added.
 
 ## License
 
